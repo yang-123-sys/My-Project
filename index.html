@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秦地药笺，陕北知源</title>
+    <!-- 引入外部 CSS 文件 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 整体容器，用于左右布局 -->
+    <div class="container">
+        
+        <!-- 左侧：标题与标语区 -->
+        <div class="left-content">
+            <h1 class="main-title">阅秦地药笺，寻延安百草</h1>
+            <p class="sub-title">人命至重，有贵千金，一方济之，德逾于此。</p >
+            <p class="footer-text">————孙思邈《备急千金要方》</p >
+              <!-- 底部药材排版区 -->
+<div class="herb-list">
+    <div class="herb-item" style="--y: -30px;">
+        <img src="images/zizhou.png" alt="子洲黄芪">
+        <p>子洲黄芪</p >
+    </div>
+    <div class="herb-item" style="--y: -10px;">
+        <img src="images/beimu.png" alt="太白贝母">
+        <p>太白贝母</p >
+    </div>
+    <div class="herb-item"  style="--y: 0px;">
+        <img src="images/hengshan.png" alt="横山远志">
+        <p>横山远志</p >
+    </div>
+    <div class="herb-item" style="--y: 20px;">
+        <img src="images/fengxian.png" alt="凤县花椒">
+        <p>凤县花椒</p >
+    </div>
+    <div class="herb-item"  style="--y: 40px;">
+        <img src="images/luonan.png" alt="洛南半夏">
+        <p>洛南半夏</p >
+    </div>
+</div>
+        </div>
+
+        <!-- 右侧：登录框区 -->
+        <div class="login-box">
+            <h2 class="login-title">欢迎登录</h2>
+            <form action="#" method="POST">
+    <div class="input-group">
+        <input type="text" placeholder="请输入账号" required>
+    </div>
+    
+    <div class="input-group">
+        <input type="password" placeholder="请输入密码" required>
+    </div>
+    
+    <div class="input-group captcha-row">
+        <input type="text" placeholder="请输入验证码" required>
+        <div class="captcha-img" title="点击刷新">J7BO</div>
+    </div>
+    
+    <!-- 主按钮：登录 -->
+    <button type="submit" class="login-btn" onclick="window.location.href='herb-list.html'">登 录</button>
+    <!-- 底部辅助链接：忘记密码 & 注册 -->
+    <div class="form-footer">
+        <a href=" " class="link-text">忘记密码？</a >
+        <a href="register.html" class="link-text highlight">没有账号？去注册</a >
+    </div>
+</form>
+        </div>
+    </div>
+</body>
+</html>
